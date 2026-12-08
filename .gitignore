@@ -1,0 +1,9 @@
+matrix
+
+*.o
+
+.vscode/
+
+.idea/
+
+*.exe
